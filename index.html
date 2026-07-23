@@ -1,0 +1,1597 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>다시, 나에게 | 오행 에너지 리포트</title>
+
+  <meta
+    name="description"
+    content="사주오행과 여성 에너지, 차크라를 통해 나를 이해하는 3분 리포트"
+  >
+
+  <style>
+    :root {
+      --bg: #f7f2eb;
+      --paper: rgba(255, 255, 255, 0.92);
+      --text: #292620;
+      --sub: #81796f;
+      --line: #e7ddd1;
+      --brown: #8b684c;
+      --brown-dark: #594436;
+      --cream: #fffaf4;
+      --sage: #78937d;
+      --sage-light: #e7eee7;
+      --rose: #d8aaa6;
+      --danger: #bd5d59;
+      --success: #4d7d63;
+      --shadow: 0 30px 80px rgba(77, 62, 45, 0.14);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      min-height: 100vh;
+      padding: 22px;
+      color: var(--text);
+
+      font-family:
+        Pretendard,
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        sans-serif;
+
+      background:
+        radial-gradient(
+          circle at 10% 10%,
+          rgba(210, 228, 212, 0.85),
+          transparent 28%
+        ),
+        radial-gradient(
+          circle at 90% 15%,
+          rgba(230, 214, 228, 0.75),
+          transparent 30%
+        ),
+        radial-gradient(
+          circle at 50% 100%,
+          rgba(236, 216, 190, 0.65),
+          transparent 35%
+        ),
+        linear-gradient(
+          145deg,
+          #faf6ef 0%,
+          #f2ece4 100%
+        );
+    }
+
+    button,
+    input,
+    select {
+      font: inherit;
+    }
+
+    button {
+      border: 0;
+    }
+
+    .page {
+      width: 100%;
+      max-width: 620px;
+      margin: 0 auto;
+    }
+
+    .brand {
+      margin: 16px 0 22px;
+      text-align: center;
+    }
+
+    .brand-name {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 13px;
+      letter-spacing: 0.25em;
+      color: var(--brown);
+    }
+
+    .brand-line {
+      margin-top: 6px;
+      font-size: 12px;
+      color: var(--sub);
+    }
+
+    .card {
+      position: relative;
+      overflow: hidden;
+
+      width: 100%;
+      min-height: 680px;
+      padding: 42px 30px;
+
+      border: 1px solid rgba(255, 255, 255, 0.8);
+      border-radius: 30px;
+
+      background: var(--paper);
+      backdrop-filter: blur(18px);
+      box-shadow: var(--shadow);
+    }
+
+    .card::before {
+      position: absolute;
+      top: -80px;
+      right: -80px;
+
+      width: 220px;
+      height: 220px;
+
+      border-radius: 50%;
+      background: rgba(221, 231, 218, 0.45);
+
+      content: "";
+      pointer-events: none;
+    }
+
+    .card::after {
+      position: absolute;
+      bottom: -100px;
+      left: -100px;
+
+      width: 250px;
+      height: 250px;
+
+      border-radius: 50%;
+      background: rgba(232, 213, 205, 0.35);
+
+      content: "";
+      pointer-events: none;
+    }
+
+    .screen {
+      position: relative;
+      z-index: 1;
+      display: none;
+      animation: fadeUp 0.55s ease;
+    }
+
+    .screen.active {
+      display: block;
+    }
+
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(14px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .eyebrow {
+      margin-bottom: 14px;
+      text-align: center;
+
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.15em;
+
+      color: var(--sage);
+    }
+
+    h1 {
+      margin-bottom: 18px;
+
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(34px, 8vw, 52px);
+      font-weight: 500;
+      line-height: 1.18;
+      letter-spacing: -0.04em;
+      text-align: center;
+    }
+
+    h2 {
+      margin-bottom: 14px;
+
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 29px;
+      font-weight: 500;
+      line-height: 1.35;
+      text-align: center;
+    }
+
+    .lead {
+      max-width: 460px;
+      margin: 0 auto 30px;
+
+      font-size: 15px;
+      line-height: 1.85;
+      text-align: center;
+
+      color: var(--sub);
+    }
+
+    .quote {
+      margin: 28px 0;
+      padding: 20px;
+
+      border: 1px solid var(--line);
+      border-radius: 18px;
+
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 16px;
+      line-height: 1.75;
+      text-align: center;
+
+      background: rgba(255, 250, 244, 0.72);
+    }
+
+    .primary-btn {
+      display: block;
+
+      width: 100%;
+      padding: 17px 18px;
+
+      border-radius: 15px;
+
+      color: #fff;
+      background:
+        linear-gradient(
+          135deg,
+          var(--brown-dark),
+          var(--brown)
+        );
+
+      font-size: 16px;
+      font-weight: 700;
+
+      cursor: pointer;
+
+      box-shadow:
+        0 12px 28px rgba(89, 68, 54, 0.2);
+
+      transition:
+        transform 0.2s ease,
+        opacity 0.2s ease;
+    }
+
+    .primary-btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .primary-btn:disabled {
+      opacity: 0.55;
+      cursor: not-allowed;
+      transform: none;
+    }
+
+    .ghost-btn {
+      width: 100%;
+      margin-top: 10px;
+      padding: 12px;
+
+      color: var(--sub);
+      background: transparent;
+
+      font-size: 13px;
+      cursor: pointer;
+    }
+
+    .mini-note {
+      margin-top: 16px;
+
+      font-size: 11px;
+      line-height: 1.65;
+      text-align: center;
+
+      color: #9a9188;
+    }
+
+    .form-grid {
+      display: grid;
+      gap: 18px;
+      margin-top: 28px;
+    }
+
+    .field label,
+    .field-title {
+      display: block;
+      margin-bottom: 8px;
+
+      font-size: 13px;
+      font-weight: 700;
+
+      color: #625c54;
+    }
+
+    .field input,
+    .field select {
+      width: 100%;
+      padding: 14px 15px;
+
+      border: 1px solid var(--line);
+      border-radius: 13px;
+
+      color: var(--text);
+      background: #fff;
+
+      font-size: 15px;
+      outline: none;
+
+      transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+    }
+
+    .field input:focus,
+    .field select:focus {
+      border-color: var(--brown);
+      box-shadow:
+        0 0 0 4px rgba(139, 104, 76, 0.09);
+    }
+
+    .radio-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .radio-card {
+      position: relative;
+
+      padding: 14px;
+
+      border: 1px solid var(--line);
+      border-radius: 13px;
+
+      background: #fff;
+      cursor: pointer;
+
+      transition:
+        border-color 0.2s ease,
+        background 0.2s ease;
+    }
+
+    .radio-card input {
+      position: absolute;
+      opacity: 0;
+    }
+
+    .radio-card:has(input:checked) {
+      border-color: var(--brown);
+      background: #fbf5ed;
+    }
+
+    .radio-label {
+      display: block;
+
+      font-size: 14px;
+      font-weight: 700;
+      text-align: center;
+    }
+
+    .lunar-extra {
+      display: none;
+
+      margin-top: 10px;
+      padding: 13px;
+
+      border: 1px solid var(--line);
+      border-radius: 13px;
+
+      color: var(--sub);
+      background: #fffaf4;
+
+      font-size: 12px;
+      line-height: 1.6;
+    }
+
+    .lunar-extra.show {
+      display: block;
+    }
+
+    .inline-check {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+    }
+
+    .inline-check input {
+      width: 17px;
+      height: 17px;
+      margin-top: 1px;
+      flex: 0 0 auto;
+    }
+
+    .progress-wrap {
+      margin: 30px 0;
+    }
+
+    .progress-track {
+      overflow: hidden;
+
+      height: 8px;
+
+      border-radius: 999px;
+      background: #eee6dc;
+    }
+
+    .progress-bar {
+      width: 0%;
+      height: 100%;
+
+      border-radius: 999px;
+      background:
+        linear-gradient(
+          90deg,
+          var(--sage),
+          var(--rose),
+          var(--brown)
+        );
+
+      transition: width 0.7s ease;
+    }
+
+    .loading-orb {
+      display: grid;
+      place-items: center;
+
+      width: 112px;
+      height: 112px;
+      margin: 40px auto 26px;
+
+      border: 1px solid rgba(139, 104, 76, 0.22);
+      border-radius: 50%;
+
+      background:
+        radial-gradient(
+          circle,
+          #fff 0%,
+          #f2e9dd 66%,
+          #dfd0bf 100%
+        );
+
+      font-size: 38px;
+
+      box-shadow:
+        0 0 0 16px rgba(255, 255, 255, 0.45),
+        0 22px 45px rgba(94, 73, 55, 0.13);
+
+      animation: breathe 2.2s ease-in-out infinite;
+    }
+
+    @keyframes breathe {
+      0%,
+      100% {
+        transform: scale(0.96);
+        box-shadow:
+          0 0 0 12px rgba(255, 255, 255, 0.42),
+          0 20px 40px rgba(94, 73, 55, 0.12);
+      }
+
+      50% {
+        transform: scale(1.04);
+        box-shadow:
+          0 0 0 22px rgba(255, 255, 255, 0.25),
+          0 28px 56px rgba(94, 73, 55, 0.17);
+      }
+    }
+
+    .loading-text {
+      min-height: 52px;
+
+      font-size: 15px;
+      line-height: 1.7;
+      text-align: center;
+
+      color: var(--sub);
+    }
+
+    .result-symbol {
+      display: grid;
+      place-items: center;
+
+      width: 92px;
+      height: 92px;
+      margin: 18px auto;
+
+      border-radius: 50%;
+
+      font-size: 39px;
+
+      box-shadow:
+        0 18px 40px rgba(73, 58, 44, 0.15);
+    }
+
+    .result-name {
+      margin-bottom: 10px;
+
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 35px;
+      text-align: center;
+    }
+
+    .result-summary {
+      max-width: 430px;
+      margin: 0 auto 26px;
+
+      font-size: 14px;
+      line-height: 1.8;
+      text-align: center;
+
+      color: var(--sub);
+    }
+
+    .preview-panel {
+      display: grid;
+      gap: 11px;
+
+      margin: 25px 0;
+      padding: 18px;
+
+      border: 1px solid var(--line);
+      border-radius: 20px;
+
+      background: var(--cream);
+    }
+
+    .preview-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+
+      padding: 11px 12px;
+
+      border-radius: 12px;
+
+      color: #514b44;
+      background: rgba(255, 255, 255, 0.8);
+
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .preview-icon {
+      width: 27px;
+      flex: 0 0 auto;
+      text-align: center;
+      font-size: 18px;
+    }
+
+    .blur-text {
+      overflow: hidden;
+
+      margin-left: auto;
+      width: 86px;
+      height: 10px;
+
+      border-radius: 999px;
+      background:
+        linear-gradient(
+          90deg,
+          #d8cec3,
+          #eee6dc,
+          #d8cec3
+        );
+
+      filter: blur(2px);
+      opacity: 0.85;
+    }
+
+    .gate-box {
+      margin-top: 22px;
+      padding: 20px;
+
+      border: 1px solid var(--line);
+      border-radius: 20px;
+
+      background: rgba(255, 255, 255, 0.86);
+    }
+
+    .gate-title {
+      margin-bottom: 7px;
+
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 22px;
+      text-align: center;
+    }
+
+    .gate-desc {
+      margin-bottom: 18px;
+
+      font-size: 13px;
+      line-height: 1.7;
+      text-align: center;
+
+      color: var(--sub);
+    }
+
+    .consent {
+      margin-top: 12px;
+      padding: 13px;
+
+      border: 1px solid var(--line);
+      border-radius: 13px;
+
+      background: #fff;
+    }
+
+    .consent label {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+
+      font-size: 12px;
+      line-height: 1.6;
+
+      color: #5e574f;
+      cursor: pointer;
+    }
+
+    .consent input {
+      width: 16px;
+      height: 16px;
+      margin-top: 2px;
+      flex: 0 0 auto;
+    }
+
+    details {
+      margin-top: 9px;
+
+      font-size: 11px;
+      line-height: 1.7;
+
+      color: var(--sub);
+    }
+
+    summary {
+      cursor: pointer;
+      color: var(--brown);
+    }
+
+    .required {
+      color: var(--danger);
+    }
+
+    .optional {
+      color: var(--sub);
+    }
+
+    .success-mark {
+      display: grid;
+      place-items: center;
+
+      width: 92px;
+      height: 92px;
+      margin: 50px auto 24px;
+
+      border-radius: 50%;
+
+      color: var(--success);
+      background: var(--sage-light);
+
+      font-size: 39px;
+    }
+
+    .success-copy {
+      max-width: 430px;
+      margin: 0 auto 22px;
+
+      font-size: 14px;
+      line-height: 1.85;
+      text-align: center;
+
+      color: var(--sub);
+    }
+
+    .mail-tip {
+      padding: 17px;
+
+      border: 1px solid var(--line);
+      border-radius: 16px;
+
+      font-size: 12px;
+      line-height: 1.75;
+
+      color: #686057;
+      background: var(--cream);
+    }
+
+    .error-message {
+      display: none;
+
+      margin-top: 12px;
+
+      font-size: 12px;
+      line-height: 1.6;
+      text-align: center;
+
+      color: var(--danger);
+    }
+
+    .error-message.show {
+      display: block;
+    }
+
+    footer {
+      padding: 20px 10px;
+
+      font-size: 11px;
+      line-height: 1.7;
+      text-align: center;
+
+      color: #9a9187;
+    }
+
+    @media (max-width: 520px) {
+      body {
+        padding: 12px;
+      }
+
+      .card {
+        min-height: calc(100vh - 70px);
+        padding: 34px 20px;
+        border-radius: 24px;
+      }
+
+      h1 {
+        font-size: 38px;
+      }
+
+      h2 {
+        font-size: 25px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main class="page">
+    <header class="brand">
+      <div class="brand-name">OPSSEO SOUL REPORT</div>
+      <div class="brand-line">다시, 나에게.</div>
+    </header>
+
+    <section class="card">
+
+      <!-- 1. 시작 화면 -->
+      <div class="screen active" id="introScreen">
+        <div class="eyebrow">3-MINUTE SOUL JOURNEY</div>
+
+        <h1>
+          나를 다시<br>
+          사랑하는 시간
+        </h1>
+
+        <p class="lead">
+          사주는 미래를 단정하는 답이 아니라,<br>
+          내가 왜 이렇게 느끼고 살아왔는지를 이해하는
+          하나의 지도입니다.
+        </p>
+
+        <div class="quote">
+          “당신은 사랑받기 위해<br>
+          더 완벽해질 필요가 없습니다.”
+        </div>
+
+        <button
+          type="button"
+          class="primary-btn"
+          id="startButton"
+        >
+          나의 에너지 만나러 가기
+        </button>
+
+        <p class="mini-note">
+          입력한 정보는 리포트 분석과 발송 목적으로만 사용됩니다.
+        </p>
+      </div>
+
+
+      <!-- 2. 생년월일 입력 -->
+      <div class="screen" id="birthScreen">
+        <div class="eyebrow">STEP 1 · BIRTH ENERGY</div>
+
+        <h2>
+          태어난 순간의<br>
+          에너지를 알려주세요
+        </h2>
+
+        <p class="lead">
+          이메일은 아직 받지 않아요.<br>
+          먼저 당신의 에너지를 살짝 보여드릴게요.
+        </p>
+
+        <form id="birthForm">
+          <div class="form-grid">
+
+            <div class="field">
+              <label for="userName">이름</label>
+              <input
+                type="text"
+                id="userName"
+                placeholder="홍길동"
+                autocomplete="name"
+                required
+              >
+            </div>
+
+            <div class="field">
+              <span class="field-title">생년월일 기준</span>
+
+              <div class="radio-row">
+                <label class="radio-card">
+                  <input
+                    type="radio"
+                    name="calendarType"
+                    value="solar"
+                    checked
+                  >
+                  <span class="radio-label">양력</span>
+                </label>
+
+                <label class="radio-card">
+                  <input
+                    type="radio"
+                    name="calendarType"
+                    value="lunar"
+                  >
+                  <span class="radio-label">음력</span>
+                </label>
+              </div>
+
+              <div
+                class="lunar-extra"
+                id="lunarExtra"
+              >
+                <label class="inline-check">
+                  <input
+                    type="checkbox"
+                    id="lunarLeapMonth"
+                  >
+                  <span>
+                    윤달 생일입니다.
+                    윤달인지 모르겠다면 체크하지 않아도 됩니다.
+                  </span>
+                </label>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="userBirth">생년월일</label>
+              <input
+                type="date"
+                id="userBirth"
+                required
+              >
+            </div>
+
+            <div class="field">
+              <label for="userTime">
+                태어난 시간
+                <span class="optional">(선택)</span>
+              </label>
+
+              <select id="userTime">
+                <option value="unknown">
+                  잘 모르겠어요
+                </option>
+                <option value="0">
+                  자시 · 23:30~01:29
+                </option>
+                <option value="1">
+                  축시 · 01:30~03:29
+                </option>
+                <option value="2">
+                  인시 · 03:30~05:29
+                </option>
+                <option value="3">
+                  묘시 · 05:30~07:29
+                </option>
+                <option value="4">
+                  진시 · 07:30~09:29
+                </option>
+                <option value="5">
+                  사시 · 09:30~11:29
+                </option>
+                <option value="6">
+                  오시 · 11:30~13:29
+                </option>
+                <option value="7">
+                  미시 · 13:30~15:29
+                </option>
+                <option value="8">
+                  신시 · 15:30~17:29
+                </option>
+                <option value="9">
+                  유시 · 17:30~19:29
+                </option>
+                <option value="10">
+                  술시 · 19:30~21:29
+                </option>
+                <option value="11">
+                  해시 · 21:30~23:29
+                </option>
+              </select>
+            </div>
+
+            <button
+              type="submit"
+              class="primary-btn"
+              id="analyzeButton"
+            >
+              내 에너지 분석하기
+            </button>
+          </div>
+        </form>
+      </div>
+
+
+      <!-- 3. 분석 중 -->
+      <div class="screen" id="loadingScreen">
+        <div class="eyebrow">READING YOUR ENERGY</div>
+
+        <div class="loading-orb" id="loadingOrb">
+          ☯
+        </div>
+
+        <h2>
+          당신의 시간을<br>
+          천천히 읽고 있어요
+        </h2>
+
+        <div class="progress-wrap">
+          <div class="progress-track">
+            <div
+              class="progress-bar"
+              id="progressBar"
+            ></div>
+          </div>
+        </div>
+
+        <div
+          class="loading-text"
+          id="loadingText"
+        >
+          태어난 날의 계절을 살펴보고 있습니다.
+        </div>
+      </div>
+
+
+      <!-- 4. 결과 일부 공개 + 이메일 게이트 -->
+      <div class="screen" id="teaserScreen">
+        <div class="eyebrow">YOUR ENERGY WAS FOUND</div>
+
+        <div
+          class="result-symbol"
+          id="resultSymbol"
+        >
+          🌿
+        </div>
+
+        <div
+          class="result-name"
+          id="resultName"
+        >
+          목(木)
+        </div>
+
+        <p
+          class="result-summary"
+          id="resultSummary"
+        >
+          당신 안에는 새로운 시작을 피워내는 에너지가
+          흐르고 있습니다.
+        </p>
+
+        <div class="preview-panel">
+          <div class="preview-row">
+            <span class="preview-icon">🌙</span>
+            <span>내 안의 여성 에너지</span>
+            <span class="blur-text"></span>
+          </div>
+
+          <div class="preview-row">
+            <span class="preview-icon">☯</span>
+            <span>수용 에너지와 발현 에너지</span>
+            <span class="blur-text"></span>
+          </div>
+
+          <div class="preview-row">
+            <span class="preview-icon">🌈</span>
+            <span>지금 필요한 차크라</span>
+            <span class="blur-text"></span>
+          </div>
+
+          <div class="preview-row">
+            <span class="preview-icon">🎨</span>
+            <span>나를 회복시키는 행운의 색</span>
+            <span class="blur-text"></span>
+          </div>
+
+          <div class="preview-row">
+            <span class="preview-icon">🧘</span>
+            <span>오늘의 명상과 작은 의식</span>
+            <span class="blur-text"></span>
+          </div>
+
+          <div class="preview-row">
+            <span class="preview-icon">💌</span>
+            <span>오늘의 나에게 보내는 편지</span>
+            <span class="blur-text"></span>
+          </div>
+        </div>
+
+        <div class="gate-box">
+          <div class="gate-title">
+            전체 리포트를 보내드릴게요
+          </div>
+
+          <p class="gate-desc">
+            이메일을 입력하면 오행별 맞춤 리포트가
+            자동으로 발송됩니다.
+          </p>
+
+          <form id="emailForm">
+            <div class="field">
+              <label for="userEmail">
+                이메일 주소
+              </label>
+
+              <input
+                type="email"
+                id="userEmail"
+                placeholder="example@gmail.com"
+                autocomplete="email"
+                required
+              >
+            </div>
+
+            <div class="consent">
+              <label>
+                <input
+                  type="checkbox"
+                  id="privacyConsent"
+                  required
+                >
+
+                <span>
+                  개인정보 수집 및 이용에 동의합니다.
+                  <strong class="required">(필수)</strong>
+                </span>
+              </label>
+
+              <details>
+                <summary>
+                  개인정보 수집 및 이용 내용 보기
+                </summary>
+
+                <div>
+                  수집 항목: 이름, 이메일, 생년월일,
+                  양력·음력 구분, 태어난 시간<br>
+                  이용 목적: 오행 리포트 분석 및 이메일 발송<br>
+                  보유 기간: 목적 달성 또는 동의 철회 시까지<br>
+                  동의를 거부할 수 있으나, 거부 시 리포트
+                  발송이 제한됩니다.
+                </div>
+              </details>
+            </div>
+
+            <div class="consent">
+              <label>
+                <input
+                  type="checkbox"
+                  id="marketingConsent"
+                >
+
+                <span>
+                  옵써의 자기이해 콘텐츠, 명상, 신제품과
+                  이벤트 소식을 이메일로 받아보겠습니다.
+                  <strong class="optional">(선택)</strong>
+                </span>
+              </label>
+            </div>
+
+            <button
+              type="submit"
+              class="primary-btn"
+              id="emailButton"
+              style="margin-top: 15px;"
+            >
+              무료 리포트 이메일로 받기
+            </button>
+
+            <div
+              class="error-message"
+              id="emailError"
+            ></div>
+          </form>
+        </div>
+      </div>
+
+
+      <!-- 5. 완료 -->
+      <div class="screen" id="successScreen">
+        <div class="success-mark">✓</div>
+
+        <div class="eyebrow">YOUR LETTER IS ON THE WAY</div>
+
+        <h2>
+          오늘의 편지를<br>
+          보내드렸어요
+        </h2>
+
+        <p class="success-copy">
+          당신을 판단하기 위한 리포트가 아니라,<br>
+          당신이 원래 가진 빛을 기억하도록 돕는
+          편지이길 바랍니다.
+        </p>
+
+        <div class="mail-tip">
+          💌 메일이 보이지 않는다면
+          <strong>스팸함 또는 프로모션함</strong>도 확인해 주세요.<br>
+          처음 받은 메일에서 ‘스팸이 아닙니다’를 눌러주면
+          다음 편지를 더 잘 받아볼 수 있어요.
+        </div>
+
+        <div class="quote">
+          오늘은 세상보다<br>
+          당신 편을 먼저 들어주세요.
+        </div>
+      </div>
+
+    </section>
+
+    <footer>
+      본 서비스는 자기이해와 명상을 위한 콘텐츠이며,
+      의학적·심리학적 진단 또는 미래 예측을 목적으로 하지 않습니다.<br>
+      © OPSSEO. 다시, 나에게.
+    </footer>
+  </main>
+
+
+  <script>
+    const FUNCTION_URL =
+      "/.netlify/functions/subscribe";
+
+    const SCREENS = [
+      "introScreen",
+      "birthScreen",
+      "loadingScreen",
+      "teaserScreen",
+      "successScreen"
+    ];
+
+    const ELEMENT_CONTENT = {
+      "목(木)": {
+        emoji: "🌿",
+        color: "#8baa83",
+        summary:
+          "당신 안에는 새로운 가능성을 발견하고, 삶을 조금씩 성장시키는 힘이 흐르고 있어요."
+      },
+
+      "화(火)": {
+        emoji: "🔥",
+        color: "#d98272",
+        summary:
+          "당신 안에는 사람의 마음을 따뜻하게 밝히고, 삶에 생명력을 더하는 불꽃이 흐르고 있어요."
+      },
+
+      "토(土)": {
+        emoji: "🌾",
+        color: "#c7a66d",
+        summary:
+          "당신 안에는 사람을 편안하게 품고, 흔들리는 순간에도 중심을 잡아주는 힘이 흐르고 있어요."
+      },
+
+      "금(金)": {
+        emoji: "💎",
+        color: "#d2b66f",
+        summary:
+          "당신 안에는 삶의 불필요한 것을 덜어내고, 나만의 기준을 선명하게 만드는 힘이 흐르고 있어요."
+      },
+
+      "수(水)": {
+        emoji: "🌊",
+        color: "#7585b5",
+        summary:
+          "당신 안에는 보이지 않는 감정을 읽고, 삶의 깊은 의미를 발견하는 직관이 흐르고 있어요."
+      }
+    };
+
+    let birthPayload = null;
+    let analysisResult = null;
+
+
+    function showScreen(screenId) {
+      SCREENS.forEach(function (id) {
+        document
+          .getElementById(id)
+          .classList.toggle(
+            "active",
+            id === screenId
+          );
+      });
+
+      window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+      });
+    }
+
+
+    function setLoadingProgress(percent, text) {
+      document.getElementById(
+        "progressBar"
+      ).style.width = percent + "%";
+
+      document.getElementById(
+        "loadingText"
+      ).textContent = text;
+    }
+
+
+    function delay(milliseconds) {
+      return new Promise(function (resolve) {
+        window.setTimeout(resolve, milliseconds);
+      });
+    }
+
+
+    async function runLoadingSequence() {
+      const steps = [
+        {
+          percent: 18,
+          text:
+            "태어난 날의 계절을 살펴보고 있습니다."
+        },
+        {
+          percent: 38,
+          text:
+            "음양의 흐름과 오행의 균형을 읽고 있습니다."
+        },
+        {
+          percent: 59,
+          text:
+            "당신 안의 수용 에너지를 살펴보고 있습니다."
+        },
+        {
+          percent: 78,
+          text:
+            "지금 필요한 회복의 색을 찾고 있습니다."
+        },
+        {
+          percent: 94,
+          text:
+            "당신을 위한 편지를 준비하고 있습니다."
+        }
+      ];
+
+      for (const step of steps) {
+        await delay(650);
+
+        setLoadingProgress(
+          step.percent,
+          step.text
+        );
+      }
+    }
+
+
+    function showTeaser(result) {
+      const content =
+        ELEMENT_CONTENT[result.ohaeng] ||
+        ELEMENT_CONTENT["목(木)"];
+
+      const symbol =
+        document.getElementById(
+          "resultSymbol"
+        );
+
+      symbol.textContent =
+        result.emoji || content.emoji;
+
+      symbol.style.background =
+        content.color + "25";
+
+      document.getElementById(
+        "resultName"
+      ).textContent = result.ohaeng;
+
+      document.getElementById(
+        "resultSummary"
+      ).textContent = content.summary;
+
+      showScreen("teaserScreen");
+    }
+
+
+    document
+      .getElementById("startButton")
+      .addEventListener("click", function () {
+        showScreen("birthScreen");
+      });
+
+
+    document
+      .querySelectorAll(
+        'input[name="calendarType"]'
+      )
+      .forEach(function (radio) {
+        radio.addEventListener(
+          "change",
+          function () {
+            document
+              .getElementById("lunarExtra")
+              .classList.toggle(
+                "show",
+                this.value === "lunar"
+              );
+          }
+        );
+      });
+
+
+    document
+      .getElementById("birthForm")
+      .addEventListener(
+        "submit",
+        async function (event) {
+          event.preventDefault();
+
+          const analyzeButton =
+            document.getElementById(
+              "analyzeButton"
+            );
+
+          const name =
+            document
+              .getElementById("userName")
+              .value
+              .trim();
+
+          const birthDate =
+            document.getElementById(
+              "userBirth"
+            ).value;
+
+          const birthTime =
+            document.getElementById(
+              "userTime"
+            ).value;
+
+          const calendarType =
+            document.querySelector(
+              'input[name="calendarType"]:checked'
+            ).value;
+
+          const lunarLeapMonth =
+            document.getElementById(
+              "lunarLeapMonth"
+            ).checked;
+
+          if (!name || !birthDate) {
+            alert(
+              "이름과 생년월일을 입력해 주세요."
+            );
+            return;
+          }
+
+          birthPayload = {
+            action: "analyze",
+            name: name,
+            birth_date: birthDate,
+            birth_time: birthTime,
+            calendar_type: calendarType,
+            lunar_leap_month:
+              lunarLeapMonth
+          };
+
+          analyzeButton.disabled = true;
+          analyzeButton.textContent =
+            "분석을 시작하고 있어요...";
+
+          setLoadingProgress(
+            0,
+            "태어난 날의 계절을 살펴보고 있습니다."
+          );
+
+          showScreen("loadingScreen");
+
+          try {
+            const loadingPromise =
+              runLoadingSequence();
+
+            const response = await fetch(
+              FUNCTION_URL,
+              {
+                method: "POST",
+                headers: {
+                  "Content-Type":
+                    "application/json"
+                },
+                body: JSON.stringify(
+                  birthPayload
+                )
+              }
+            );
+
+            const result =
+              await response.json();
+
+            await loadingPromise;
+
+            if (
+              !response.ok ||
+              !result.success
+            ) {
+              throw new Error(
+                result.message ||
+                "분석에 실패했습니다."
+              );
+            }
+
+            setLoadingProgress(
+              100,
+              "당신만의 에너지를 찾았습니다."
+            );
+
+            analysisResult = result;
+
+            await delay(700);
+
+            showTeaser(result);
+          } catch (error) {
+            console.error(error);
+
+            alert(
+              error.message ||
+              "분석 중 문제가 발생했습니다."
+            );
+
+            showScreen("birthScreen");
+          } finally {
+            analyzeButton.disabled = false;
+            analyzeButton.textContent =
+              "내 에너지 분석하기";
+          }
+        }
+      );
+
+
+    document
+      .getElementById("emailForm")
+      .addEventListener(
+        "submit",
+        async function (event) {
+          event.preventDefault();
+
+          const emailButton =
+            document.getElementById(
+              "emailButton"
+            );
+
+          const errorBox =
+            document.getElementById(
+              "emailError"
+            );
+
+          const email =
+            document
+              .getElementById("userEmail")
+              .value
+              .trim();
+
+          const privacyConsent =
+            document.getElementById(
+              "privacyConsent"
+            ).checked;
+
+          const marketingConsent =
+            document.getElementById(
+              "marketingConsent"
+            ).checked;
+
+          errorBox.classList.remove("show");
+          errorBox.textContent = "";
+
+          if (!email) {
+            errorBox.textContent =
+              "이메일 주소를 입력해 주세요.";
+            errorBox.classList.add("show");
+            return;
+          }
+
+          if (!privacyConsent) {
+            errorBox.textContent =
+              "개인정보 수집 및 이용에 동의해 주세요.";
+            errorBox.classList.add("show");
+            return;
+          }
+
+          if (
+            !birthPayload ||
+            !analysisResult
+          ) {
+            errorBox.textContent =
+              "분석 정보가 없습니다. 처음부터 다시 진행해 주세요.";
+            errorBox.classList.add("show");
+            return;
+          }
+
+          emailButton.disabled = true;
+          emailButton.textContent =
+            "당신의 편지를 보내고 있어요...";
+
+          try {
+            const response = await fetch(
+              FUNCTION_URL,
+              {
+                method: "POST",
+                headers: {
+                  "Content-Type":
+                    "application/json"
+                },
+                body: JSON.stringify({
+                  ...birthPayload,
+
+                  action: "subscribe",
+                  email: email,
+
+                  privacy_consent:
+                    privacyConsent,
+
+                  marketing_consent:
+                    marketingConsent,
+
+                  consent_date:
+                    new Date().toISOString()
+                })
+              }
+            );
+
+            const result =
+              await response.json();
+
+            if (
+              !response.ok ||
+              !result.success
+            ) {
+              throw new Error(
+                result.message ||
+                "이메일 발송 요청에 실패했습니다."
+              );
+            }
+
+            showScreen("successScreen");
+          } catch (error) {
+            console.error(error);
+
+            errorBox.textContent =
+              error.message ||
+              "잠시 후 다시 시도해 주세요.";
+
+            errorBox.classList.add("show");
+          } finally {
+            emailButton.disabled = false;
+            emailButton.textContent =
+              "무료 리포트 이메일로 받기";
+          }
+        }
+      );
+  </script>
+</body>
+</html>
